@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Clone</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1db954">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+        <header>
+        <h1>Spotify</h1>
+        <input type="text" id="searchInput" placeholder="Buscar canción o artista...">
+        </header>
+
+        <section id="uploadSection">
+        <h2>Subir canción</h2>
+        <form id="uploadForm">
+            <input type="text" id="title" name="title" placeholder="Título" required>
+            <input type="text" id="artist" name="artist" placeholder="Artista" required>
+            <input type="file" id="image" name="image" accept="image/*" required>
+            <input type="file" id="audio" name="audio" accept="audio/*" required>
+            <button type="submit">Subir</button>
+        </form>
+        </section>
+
+
+  <main>
+    <div id="songs-container" class="songs-container"></div>
+  </main>
+
+<footer id="player" class="player hidden">
+  <img id="playerImage" src="" alt="cover">
+  <div class="player-info">
+    <h3 id="playerTitle">Título</h3>
+    <p id="playerArtist">Artista</p>
+  </div>
+
+  <div class="player-controls">
+    <button id="prevBtn">⏮️</button>
+    <button id="playPauseBtn">⏯️</button>
+    <button id="nextBtn">⏭️</button>
+  </div>
+
+  <audio id="audioPlayer"></audio>
+</footer>
+
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

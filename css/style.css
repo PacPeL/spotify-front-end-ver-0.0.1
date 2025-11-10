@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  background-color: #1db954;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+#searchInput {
+  width: 250px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  font-size: 1rem;
+}
+
+main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.songs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.song-card {
+  background-color: #181818;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.song-card:hover {
+  transform: scale(1.05);
+  background-color: #282828;
+}
+
+.song-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.song-card h3 {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.song-card p {
+  font-size: 0.9rem;
+  color: #b3b3b3;
+}
+
+.song-card audio {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.status {
+  text-align: center;
+  color: #aaa;
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+.player {
+  background-color: #181818;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-top: 2px solid #1db954;
+}
+
+.player img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+}
+
+.player-info {
+  flex: 1;
+}
+
+.hidden {
+  display: none;
+}
+
+.player-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.player-controls button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.player-controls button:hover {
+  transform: scale(1.2);
+  color: #1db954;
+}
+
+audio {
+  display: none;
+}
